@@ -25,6 +25,7 @@ I'm a digital marketing manager with **4+ years of hands-on experience** in perf
 | [Affiliate Marketing & Google Ads](https://github.com/SabaiqaNazar/affiliate-marketing-google-ads) | UK and US affiliate networks, PPC and website monetization |
 | [Healthcare SEO Case Study](https://github.com/SabaiqaNazar/enfield-royal-clinic-seo) | Keyword research, on-page SEO and organic marketing for an aesthetic clinic |
 | [Social Media Marketing Portfolio](https://github.com/SabaiqaNazar/social-media-marketing-portfolio) | Multi-platform social media, Canva design and SEO content |
+| [Moving Company Marketing & Local SEO](https://github.com/SabaiqaNazar/moving-company-marketing-local-seo) | Google Business Profile, social media and AI videos for packers & movers in Dubai, UAE |
 
 ## 🛠️ Services & skills
 
